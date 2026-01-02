@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Narcotics Control Bureau - Official website for drug control, enforcement, and public awareness initiatives" />
+  <meta name="keywords"
+    content="Narcotics Control Bureau, NCB, drug control, drug enforcement, narcotics, public awareness" />
+  <meta name="author" content="Narcotics Control Bureau" />
+  <title>Narcotics Control Bureau | Official Website</title>
+  <!-- GIGW Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Outfit:wght@400;600;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="./src/index.css" />
+</head>
+
+<body>
+  <!-- Top Bar / Accessibility Bar (GIGW) -->
+  <div class="top-accessibility-bar">
+    <div class="container container-wide">
+      <div class="top-bar-content">
+        <div class="top-bar-left">
+          <a href="#main-content" class="skip-link-text">Skip to main content</a>
+          <span class="separator">|</span>
+          <a href="#"><i class="fas fa-flag"></i> National Portal of India</a>
+        </div>
+        <div class="top-bar-right">
+          <div class="accessibility-controls">
+            <button onclick="changeFontSize('plus')" title="Increase Font Size">A+</button>
+            <button onclick="changeFontSize('normal')" title="Normal Font Size">A</button>
+            <button onclick="changeFontSize('minus')" title="Decrease Font Size">A-</button>
+          </div>
+          <span class="separator">|</span>
+          <select class="lang-selector-top">
+            <option>English</option>
+            <option>Hindi</option>
+          </select>
+          <span class="separator">|</span>
+          <div class="social-links-top">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="main-header">
+    <div class="container container-wide">
+      <div class="header-main-content">
+        <a href="/" class="logo-area">
+          <img src="./assets/logo.png" alt="NCB Logo" class="main-logo-img">
+          <div class="logo-text-group">
+            <h1 class="dept-name">Narcotics Control Bureau</h1>
+            <p class="dept-subtext">Ministry of Home Affairs, Government of India</p>
+          </div>
+        </a>
+        <div class="header-right-logos">
+          <div class="partner-logos">
+            <img src="./assets/partner-logo/Umang_PreviewLogo-removebg-preview 1.png" alt="UMANG"
+              class="partner-logo-mini">
+            <img src="./assets/partner-logo/MANAS_Logo-removebg-preview 1.png" alt="MANAS" class="partner-logo-mini">
+          </div>
+          <div class="mobile-menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation Bar -->
+  <nav class="main-nav-bar" id="main-nav">
+    <div class="container container-wide">
+      <div class="nav-flex-container">
+        <ul class="nav-menu-list">
+          <li><a href="#" class="active">Home</a></li>
+          <li class="has-dropdown">
+            <a href="#">About NCB <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="#">Overview</a></li>
+              <li><a href="#">Governance</a></li>
+              <li><a href="#">DG's Message</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="#">Organization Structure <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="#">Headquarters</a></li>
+              <li><a href="#">Zonal Offices</a></li>
+            </ul>
+          </li>
+          <li><a href="#">Navigation</a></li>
+          <li class="has-dropdown">
+            <a href="#">Media <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="#">Press Releases</a></li>
+              <li><a href="#">Gallery</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="#">Career <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="#">Vacancies</a></li>
+              <li><a href="#">Results</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="#">DLEA <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="#">Option 1</a></li>
+            </ul>
+          </li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+        <div class="nav-right-actions">
+          <a href="#" class="btn-submit-tip">Submit A Tip</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <!-- Content will be built by script.js -->
+    <div id="app"></div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer" id="footer"></footer>
+
+  <!-- Stable Script (Non-module to avoid CORS) -->
+  <script src="./src/script.js"></script>
+</body>
+
+</html>
